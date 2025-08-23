@@ -20,4 +20,13 @@ Mapping includes the followin things are as follows:
 - Understand the use case of Tool .
 - Feasibility of Automation .
 - Estimation of Workload .
-- need for human interaction .  
+- need for human interaction .
+# WebHooks 
+Webhook is used to get data from another application when the particular event occurs .
+# nodes
+Everything on the canvas is called node .
+## Three catagories of node :-
+- Start Node (trigger)
+- Action Node (.i.e. Data Transformation )
+- Exit Node
+
